@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Disease Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Plant Disease Detection from Leaf Image</h1>
+    <p>Upload an image of a plant leaf for analysis.</p>
+
+    <form id="upload-form">
+      <input type="file" id="image-upload" accept="image/*" />
+      <button type="submit" id="predict-btn">Predict</button>
+    </form>
+
+    <div id="result-box"></div>
+
+    <div class="info-box">
+      <div class="card">
+        🌿 <strong>Image Analysis</strong>
+        <p>AI analyzes leaf patterns to detect signs of disease.</p>
+      </div>
+      <div class="card">
+        🩺 <strong>Early Detection</strong>
+        <p>Helps farmers take action at early stages to save crops.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © Plant Disease Detection App — Research Use Only
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
